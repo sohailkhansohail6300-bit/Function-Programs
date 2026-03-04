@@ -1,0 +1,35 @@
+
+def Add(a,b):
+    return a+b
+
+def Subtract(a,b):
+    return a-b
+
+def Multiplication(a,b):
+    c=a*b
+    return c
+
+def Division(a,b):
+    return a/b
+
+while True:
+    num1=input('Enter num 1 or (q to quit ) : ')
+    if num1=='q':
+        break
+    num2=float(input('Enter num 2 : '))
+    print('Select operator : +, -, *, /')
+    operator=input('Enter Operator : ')
+    num=float(num1)
+    
+    if operator=='+':
+        print(f'{num} + {num2} = Result is {Add(num,num2)}')
+    elif operator=='-':
+        print(f'{num} - {num2} = Result is {Subtract(num,num2)}')
+    elif operator=='*':
+        print(f'{num} * {num2} = Result is {Multiplication(num,num2)}')
+    elif operator=='/':
+        print(f'{num} / {num2} = Result is {Division(num,num2)}')
+    else:
+        print('Please enter a digit(number) or q to quit')
+
+
